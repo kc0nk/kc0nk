@@ -1,20 +1,7 @@
-<p align="center">
-  <img src="./assets/kc0nk-linkedin-banner.webp" width="100%" alt="kc0nk — CTF, security research, and offensive security" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/kc0nk">
-    <img src="https://img.shields.io/badge/GitHub-kc0nk-161b22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: kc0nk" />
-  </a>
-  <a href="https://kc0nk.github.io/Portofolio-kc0nk/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-00b8d9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my portfolio" />
-  </a>
-</p>
-
 <h1 align="center">Hey, I'm kc0nk</h1>
 
 <p align="center">
-  <strong>CTF · Security Research · Offensive Security</strong>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00B8D9&center=true&vCenter=true&width=600&lines=CTF+%7C+Security+Research;Offensive+Security" alt="CTF, security research, and offensive security" />
 </p>
 
 <p align="center">
@@ -27,6 +14,16 @@
 
 <p align="center">
   <code>ENUMERATE</code> &nbsp;→&nbsp; <code>ANALYZE</code> &nbsp;→&nbsp; <code>EXPLOIT</code> &nbsp;→&nbsp; <code>VERIFY</code>
+</p>
+
+<br />
+
+<h2 align="center">Featured project</h2>
+
+<p align="center">
+  <a href="https://github.com/kc0nk/zra-brup">
+    <img src="https://img.shields.io/badge/Zra--Brup-JavaScript-00b8d9?style=for-the-badge&logo=javascript&logoColor=white" alt="Zra-Brup project, built with JavaScript" />
+  </a>
 </p>
 
 <br />
@@ -71,6 +68,18 @@
   <img src="https://cdn.simpleicons.org/graylog/FF3633" width="42" height="42" alt="Graylog" title="Graylog" />&nbsp;
   <img src="https://cdn.simpleicons.org/splunk/65A637" width="42" height="42" alt="Splunk" title="Splunk" />&nbsp;
   <img src="https://cdn.simpleicons.org/checkmarx/54B848" width="42" height="42" alt="Checkmarx" title="Checkmarx" />
+</p>
+
+<br />
+
+<h2 align="center">GitHub activity</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kc0nk&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics for kc0nk" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=kc0nk&theme=tokyonight&hide_border=true" alt="GitHub contribution streak for kc0nk" />
 </p>
 
 <br />
