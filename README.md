@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./assets/space-drift.gif" width="100%" alt="Bintang-bintang di angkasa bergerak naik dan turun" />
-</p>
-
 <h1 align="center">Hey, I'm kc0nk</h1>
 
 <p align="center">
